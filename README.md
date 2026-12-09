@@ -21,4 +21,9 @@ En l'anàlisi exploratòria hem vist que `smoker` és l'atribut amb més relaci�
 
 ## Ús d'IA
 
-Hem utilitzat ChatGPT com a suport per organitzar el notebook, revisar el codi i redactar les explicacions. Hem contrastat les conclusions amb els resultats obtinguts.
+Hem utilitzat eines d'IA com a suport durant el projecte:
+
+- **ChatGPT**: per organitzar el notebook, revisar el codi i redactar les explicacions dels apartats 2.1 i 2.2.
+- **Claude**: ens ha ajudat a programar i redactar l'apartat 2.3 (avaluació final del model al test, gràfiques de resultats, anàlisi d'errors per subgrups, importància dels atributs, cas d'ús i possibles millores).
+
+**Reflexió crítica:** les eines d'IA ens han ajudat a estructurar el treball i a escriure el codi més ràpid, però no les hem fet servir per prendre les decisions del projecte sense revisar-les. Hem executat tot el notebook, hem comprovat que els números del text coincideixen amb els resultats obtinguts i que les conclusions de l'apartat 2.3 quadren amb el que havíem vist a l'EDA (per exemple, la importància de `smoker` i la relació entre `bmi` i `charges` en els fumadors). També hem vist que, si no s'entén bé cada gràfica, és fàcil acceptar una interpretació que sona bé però que no està justificada, i per això hem revisat cada conclusió abans d'incloure-la.
