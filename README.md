@@ -12,6 +12,8 @@ Utilitzem el dataset [Medical Cost Personal Datasets](https://www.kaggle.com/dat
 
 En l'anàlisi exploratòria hem vist que `smoker` és l'atribut amb més relació amb les despeses mèdiques. També hem observat que la relació entre `bmi` i `charges` és molt més forta entre les persones fumadores.
 
+El model final és un **Random Forest** (200 arbres, `min_samples_leaf=5`), triat pel MAE més baix a la validació creuada. Al test obté un **MAE de 2.393** i un **R² de 0,90**, davant d'un MAE de 8.548 de la baseline (la mediana).
+
 ## Execució
 
 1. Clonar o descarregar el repositori.
